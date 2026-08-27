@@ -13,6 +13,7 @@ venv/
 
 # Run artifacts — every agent run writes a timestamped folder under runs/.
 # Each can be tens of MB of screenshots; keep them local, don't track.
+# Demo fixture: this comment-only change exercises GitHub-to-Notion intake.
 runs/
 
 # Metrics DB — local source-of-truth for the flow runner. Its numbers are already
